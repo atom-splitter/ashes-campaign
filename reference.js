@@ -14,7 +14,7 @@ globalThis.journalContent["reference"] = [
     "type": "places",
     "sample": true,
     "summary": "A roadside camp with a working well, a fire ring, and an old receiver.",
-    "links": ["journal/session-1", "quests/repair-the-well", "maps/service-road"]
+    "links": ["journal/session-1", "quests/repair-the-well"]
   },
   {
     "id": "slate-relay",

@@ -5,7 +5,6 @@ globalThis.journalContent["briefing"] = {
   "destination": {
     "name": "Slate Relay",
     "note": "The party agreed to follow the service road up from Waypost Camp.",
-    "place": "slate-relay",
-    "map": "service-road"
+    "place": "slate-relay"
   }
 };

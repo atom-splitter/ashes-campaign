@@ -7,7 +7,7 @@ globalThis.journalContent["quests"] = [
     "sample": true,
     "summary": "Trace the repeating tone heard at Waypost Camp.",
     "nextStep": "Follow the old service road to Slate Relay and check whether the station is still transmitting.",
-    "links": ["journal/session-2", "maps/service-road", "reference/slate-relay"]
+    "links": ["journal/session-2", "reference/slate-relay"]
   },
   {
     "id": "repair-the-well",

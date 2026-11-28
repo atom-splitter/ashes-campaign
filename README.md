@@ -32,4 +32,4 @@ In a session’s `tracker` object, the template fields map in order to `sessionD
 
 ## Upload to GitHub Pages
 
-Upload `index.html`, `styles.css`, all eight `.js` files, the three `.jpg` files, and `Radio Free Basin - Pilot - Take 12.mp3` together at the repository root. The pilot cue script is a local production document. Select the repository root as the Pages publishing source.
+Upload `index.html`, `styles.css`, all eight `.js` files, the three `.jpg` files, `Iron_Basin_Player_Safe_Map.png`, and `Radio Free Basin - Pilot - Take 12.mp3` together at the repository root. The pilot cue script is a local production document. Select the repository root as the Pages publishing source.
